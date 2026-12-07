@@ -1,7 +1,7 @@
 const express = require('express');
 const mongoose = require('mongoose');
 const app = express();
-const uri = 'mongodb+srv://ahmed12shata_db_user:qtvpvOT5ZnZ9CbNX@cluster0.w1f78pk.mongodb.net';
+const uri = 'mongodb+srv://ahmed12shata_db_user:qtvpvOT5ZnZ9CbNX@cluster0.w1f78pk.mongodb.net';//this isnt the real uri for safety reasons
 
 async function databaseConnect() {
     try {
